@@ -200,3 +200,48 @@
   -ms-overflow-style: none;
   scrollbar-width: none;
 }
+
+/* Customer-care policy pages */
+.policy-content section + section {
+  margin-top: 3.5rem;
+  padding-top: 3.5rem;
+  border-top: 1px solid rgb(27 45 36 / 0.1);
+}
+.policy-content h2 {
+  max-width: 44rem;
+  font-family: var(--font-playfair), ui-serif, Georgia, serif;
+  font-size: clamp(1.75rem, 4vw, 2.25rem);
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+}
+.policy-content p,
+.policy-content ol {
+  max-width: 46rem;
+  margin-top: 1.25rem;
+  color: rgb(27 45 36 / 0.7);
+  font-size: 1rem;
+  line-height: 1.85;
+}
+.policy-content ol {
+  list-style: decimal;
+  padding-left: 1.4rem;
+}
+.policy-content li {
+  padding-left: 0.45rem;
+}
+.policy-content li + li {
+  margin-top: 0.75rem;
+}
+.policy-content strong {
+  color: rgb(27 45 36 / 0.95);
+  font-weight: 600;
+}
+.policy-content a {
+  color: #a95539;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+.policy-content a:hover {
+  color: #1b2d24;
+}

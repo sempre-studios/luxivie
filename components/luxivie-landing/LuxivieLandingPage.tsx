@@ -252,6 +252,8 @@ export function LuxivieLandingPage({ products }: LuxivieLandingPageProps) {
             <nav className="flex flex-wrap gap-x-7 gap-y-3 text-xs font-medium tracking-[0.04em]">
               <Link href="/#products" className="hover:text-lux-accent">Where to buy</Link>
               <Link href="/blog" className="hover:text-lux-accent">Hair care guides</Link>
+              <Link href="/shipping" className="hover:text-lux-accent">Shipping &amp; Delivery</Link>
+              <Link href="/returns" className="hover:text-lux-accent">Returns &amp; Refunds</Link>
             </nav>
             <SocialLinks className="flex gap-4 md:justify-end" />
           </div>

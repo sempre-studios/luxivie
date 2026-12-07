@@ -39,6 +39,9 @@ export default function RootLayout({
       className={`${plusJakarta.variable} ${playfair.variable} scrollbar-hide`}
     >
       <head>
+        <link rel="icon" href="/luxivie-favicon.ico" />
+        <link rel="icon" type="image/svg+xml" href="/luxivie-favicon.svg" />
+        <link rel="apple-touch-icon" href="/favicon-512.png" />
         <meta
           name="google-site-verification"
           content="ygwzXbhcNOl2BeYyStBUYyAcnNEaorH9scUSmqFRoIs"
